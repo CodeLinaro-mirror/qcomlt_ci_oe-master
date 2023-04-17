@@ -1,29 +1,10 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-04-14 19:24:14.496410169 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-04-14 19:24:14.376409516 +0000
-@@ -0,0 +1,26 @@
-+<?xml version="1.0" encoding="UTF-8"?>
-+<manifest>
-+  <remote name="bitbucket" fetch="https://bitbucket.org"/>
-+  <remote name="github" fetch="https://github.com"/>
-+  <remote name="linaro" fetch="http://git.linaro.org"/>
-+  <remote name="oe" fetch="git://git.openembedded.org"/>
-+  <remote name="shr" fetch="http://git.shr-project.org"/>
-+  <remote name="yocto" fetch="http://git.yoctoproject.org"/>
-+  
-+  <default revision="master" sync-j="4"/>
-+  
-+  <project name="96boards/meta-96boards" path="layers/meta-96boards" remote="github" revision="86b54db053ad0dfcb7d92cf9fc77cf89ef8935a3" upstream="master" dest-branch="master"/>
-+  <project name="96boards/meta-rpb" path="layers/meta-rpb" remote="github" revision="ec19a9b0b2a0b398952bf3ccc56aea54dc92c96f" upstream="master" dest-branch="master"/>
-+  <project name="96boards/oe-rpb-manifest" path="conf" remote="github" revision="6b18611f3cde33c968b27add90ed0d055e556bbc" upstream="qcom/master" dest-branch="qcom/master">
-+    <linkfile src="setup-environment-internal" dest="setup-environment"/>
-+  </project>
-+  <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="4b98e0655f2766a69667c95068a89775f352dcc4" upstream="master" dest-branch="master"/>
-+  <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="efa053885f63a82618cf14d9bb5a1143d52edb9a" upstream="master" dest-branch="master"/>
-+  <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="48c07a48a0e7d56266f20a01bb0c8ebc1085453b" upstream="master" dest-branch="master"/>
-+  <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="db1f7df233f7e7b498f7eb657d702fa6f126d09b" upstream="master" dest-branch="master"/>
-+  <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="41fefb7cf44a89022a381e672c44a48dd9fb533c" upstream="master" dest-branch="master"/>
-+  <project name="ndechesne/meta-qcom" path="layers/meta-qcom" remote="github" revision="c67d2f628e59802446de3d005210fb52b3cdd32d" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/bitbake" path="bitbake" remote="github" revision="b4763c2c93e7494e0a27f5970c19c1aac66c228b" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="f7a6c2ebdcda78695bb272bed762b8a727777561" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="f4a4de1dc3521695c14dfc206fa4cd0e10c250aa" upstream="master" dest-branch="master"/>
-+</manifest>
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-04-14 19:24:14.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-04-17 00:04:34.662782820 +0000
+@@ -21,6 +21,6 @@
+   <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="41fefb7cf44a89022a381e672c44a48dd9fb533c" upstream="master" dest-branch="master"/>
+   <project name="ndechesne/meta-qcom" path="layers/meta-qcom" remote="github" revision="c67d2f628e59802446de3d005210fb52b3cdd32d" upstream="master" dest-branch="master"/>
+   <project name="openembedded/bitbake" path="bitbake" remote="github" revision="b4763c2c93e7494e0a27f5970c19c1aac66c228b" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="f7a6c2ebdcda78695bb272bed762b8a727777561" upstream="master" dest-branch="master"/>
++  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="1b7380bc0fb523f0cbc2df853846a2dcfebfb2b3" upstream="master" dest-branch="master"/>
+   <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="f4a4de1dc3521695c14dfc206fa4cd0e10c250aa" upstream="master" dest-branch="master"/>
+ </manifest>
