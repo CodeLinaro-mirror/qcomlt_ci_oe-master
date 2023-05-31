@@ -1,16 +1,18 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-05-29 00:04:48.000000000 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-05-30 00:04:48.440782885 +0000
-@@ -17,10 +17,10 @@
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-05-30 00:04:48.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-05-31 00:04:47.918020519 +0000
+@@ -15,12 +15,12 @@
+     <linkfile src="setup-environment-internal" dest="setup-environment"/>
+   </project>
    <project name="Linaro/meta-qcom" path="layers/meta-qcom" remote="github" revision="936bc5f790a20b1223d1c613acced4becfaa3c23" upstream="master" dest-branch="master"/>
-   <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="750f71581f6364932d7ad3c86f294b992a353ff6" upstream="master" dest-branch="master"/>
+-  <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="750f71581f6364932d7ad3c86f294b992a353ff6" upstream="master" dest-branch="master"/>
++  <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="633dbeecfe0db3e4ac9750d871ad213149728d26" upstream="master" dest-branch="master"/>
    <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="c6e2ebc670faae21dfd3f39893c5d5204f9457d6" upstream="master" dest-branch="master"/>
--  <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="876a9da42acde2a72ad1e052df4f565d15160e54" upstream="master" dest-branch="master"/>
-+  <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="d9dc99282fa4a7dfce861f64e792b1a8307a4a8c" upstream="master" dest-branch="master"/>
-   <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="384e8d169a2c408e2cef03ea2deb88fb82058011" upstream="master" dest-branch="master"/>
+   <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="d9dc99282fa4a7dfce861f64e792b1a8307a4a8c" upstream="master" dest-branch="master"/>
+-  <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="384e8d169a2c408e2cef03ea2deb88fb82058011" upstream="master" dest-branch="master"/>
++  <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="384dc8f2fb32fe59160a5aba58c6d8cb7f283aa5" upstream="master" dest-branch="master"/>
    <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="cf6ffcbad5275a3428f6046468a0c9d572e813d1" upstream="master" dest-branch="master"/>
    <project name="openembedded/bitbake" path="bitbake" remote="github" revision="893f3b116b628457fe0bfaf4b8394b1cd05a90a5" upstream="master" dest-branch="master"/>
--  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="829dcb63f01651750a56e2a3d21635e53199af38" upstream="master" dest-branch="master"/>
--  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="09c5499f5885662a55a8810078e7208a1696b29f" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="1c0e1d92b27a3d9c042b458631e7d0ebd024858e" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="e34d7617b00ec9423221c9c7b96be6f9e5358e6a" upstream="master" dest-branch="master"/>
+   <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="1c0e1d92b27a3d9c042b458631e7d0ebd024858e" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="e34d7617b00ec9423221c9c7b96be6f9e5358e6a" upstream="master" dest-branch="master"/>
++  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="caef2b734d68add03dea8c94c99c10bcde6547a6" upstream="master" dest-branch="master"/>
  </manifest>
