@@ -1,14 +1,11 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-06-16 00:04:32.000000000 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-06-17 00:04:43.234437806 +0000
-@@ -18,9 +18,9 @@
-   <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="b279a4dc078ba6957815e2496820f1eadbafd58a" upstream="master" dest-branch="master"/>
-   <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="0943562aa045d80fe9b613d91db1e6b874bb6944" upstream="master" dest-branch="master"/>
-   <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="d61d6cff9c8722343656af3c7e3cc61e85e01424" upstream="master" dest-branch="master"/>
--  <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="6ecaea06d5e6e7ed0a39b4c019fc485f18e1ce55" upstream="master" dest-branch="master"/>
-+  <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="3d26f0af253e831b1fd24475a0fbbe7c9e19fcfd" upstream="master" dest-branch="master"/>
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-06-17 00:04:43.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-06-18 00:04:45.271312141 +0000
+@@ -21,6 +21,6 @@
+   <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="3d26f0af253e831b1fd24475a0fbbe7c9e19fcfd" upstream="master" dest-branch="master"/>
    <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="cf6ffcbad5275a3428f6046468a0c9d572e813d1" upstream="master" dest-branch="master"/>
    <project name="openembedded/bitbake" path="bitbake" remote="github" revision="6abdc81dec06a362bfbcc06d69b90b96bd9bef01" upstream="master" dest-branch="master"/>
-   <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="45a8bb2620b6a035ae9f42434ab1fde45e0f30cb" upstream="master" dest-branch="master"/>
--  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="60cd219affa334f578aed562857a453380aed7c6" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="eb1c947a056f3e2c80e46e5e606423e85da46caa" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="45a8bb2620b6a035ae9f42434ab1fde45e0f30cb" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="eb1c947a056f3e2c80e46e5e606423e85da46caa" upstream="master" dest-branch="master"/>
++  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="051c15a36d871ba6ae0252923c05f40e6fdefd91" upstream="master" dest-branch="master"/>
++  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="52db25c58069c4f440da33daf0474255c9fa870b" upstream="master" dest-branch="master"/>
  </manifest>
