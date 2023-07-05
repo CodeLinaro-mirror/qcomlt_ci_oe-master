@@ -1,11 +1,11 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-07-03 00:04:28.000000000 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-07-04 00:04:22.928035244 +0000
-@@ -16,7 +16,7 @@
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-07-04 00:04:22.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-07-05 00:04:38.236500198 +0000
+@@ -15,7 +15,7 @@
+     <linkfile src="setup-environment-internal" dest="setup-environment"/>
    </project>
    <project name="Linaro/meta-qcom" path="layers/meta-qcom" remote="github" revision="2482ad8ee083b1382b6338b4a325816053e22314" upstream="master" dest-branch="master"/>
-   <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="97c2690ce5edc963da7ef3f408ed6193178700f4" upstream="master" dest-branch="master"/>
--  <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="6d7e6a799babbeb8fdde9058ec716937ad3a3c19" upstream="master" dest-branch="master"/>
-+  <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="fa02cad2dae68e07e4c62a2df0ac5e247207e9ca" upstream="master" dest-branch="master"/>
+-  <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="97c2690ce5edc963da7ef3f408ed6193178700f4" upstream="master" dest-branch="master"/>
++  <project name="OSSystems/meta-browser" path="layers/meta-browser" remote="github" revision="1c6f9e97a58685799dfe412a3f437a27bd1fd2d6" upstream="master" dest-branch="master"/>
+   <project name="git/meta-arm" path="layers/meta-arm" remote="yocto" revision="fa02cad2dae68e07e4c62a2df0ac5e247207e9ca" upstream="master" dest-branch="master"/>
    <project name="git/meta-virtualization" path="layers/meta-virtualization" remote="yocto" revision="4bc2f6e550c4f8cdad1944e159a3a12b5c2f148a" upstream="master" dest-branch="master"/>
    <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="d73932ba992935bfbd7da35c933ce38440521352" upstream="master" dest-branch="master"/>
-   <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="d86e2e82c15d186141713515dfd1373013aaebd5" upstream="master" dest-branch="master"/>
