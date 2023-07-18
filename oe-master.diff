@@ -1,10 +1,9 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-07-16 00:04:33.000000000 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-07-17 00:04:36.041006883 +0000
-@@ -21,6 +21,6 @@
-   <project name="kraj/meta-clang" path="layers/meta-clang" remote="github" revision="f045005ebd56cba98b82b32d99e6b06c85eaba3e" upstream="master" dest-branch="master"/>
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-07-17 00:04:36.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-07-18 00:04:43.811941937 +0000
+@@ -22,5 +22,5 @@
    <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="d86e2e82c15d186141713515dfd1373013aaebd5" upstream="master" dest-branch="master"/>
    <project name="openembedded/bitbake" path="bitbake" remote="github" revision="a5c145f436d68f090b113cfb9b82857adc95b546" upstream="master" dest-branch="master"/>
--  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="e0035d6e51b2ccfb3b89ce4e9670f66cf382bd4f" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="d57c4655623a7271dc93cfb741ffdbf1b511a5c2" upstream="master" dest-branch="master"/>
-   <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="a542de684282bfec79f24ae2f1a2027ffde319d8" upstream="master" dest-branch="master"/>
+   <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="d57c4655623a7271dc93cfb741ffdbf1b511a5c2" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="a542de684282bfec79f24ae2f1a2027ffde319d8" upstream="master" dest-branch="master"/>
++  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="5cd967503c0574f45b814572da9503182556b431" upstream="master" dest-branch="master"/>
  </manifest>
