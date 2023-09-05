@@ -1,9 +1,9 @@
---- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-09-03 00:04:48.000000000 +0000
-+++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-09-04 00:04:52.794058540 +0000
+--- /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-cache	2023-09-04 00:04:52.000000000 +0000
++++ /builds/linaro/qcomlt/ci/configs/oe-master-poll-push-latest	2023-09-05 00:04:32.779271707 +0000
 @@ -22,5 +22,5 @@
    <project name="meta-qt5/meta-qt5" path="layers/meta-qt5" remote="github" revision="4c389047afdd368d44acc646ee3f22d93941466b" upstream="master" dest-branch="master"/>
    <project name="openembedded/bitbake" path="bitbake" remote="github" revision="5625849e9327fc71a38eea00d4506f80abc11bc6" upstream="master" dest-branch="master"/>
    <project name="openembedded/meta-openembedded" path="layers/meta-openembedded" remote="github" revision="05e32934d064daa186742084586b3111036a8e1b" upstream="master" dest-branch="master"/>
--  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="05538017cce6ada76f98dc3fa99239f3d4db0eb7" upstream="master" dest-branch="master"/>
-+  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="67c287c8131c7e896f6992d32a26d097cbd6414e" upstream="master" dest-branch="master"/>
+-  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="67c287c8131c7e896f6992d32a26d097cbd6414e" upstream="master" dest-branch="master"/>
++  <project name="openembedded/openembedded-core" path="layers/openembedded-core" remote="github" revision="0c3a6a74531d3860a3849a1f53f6709d6a0e88a5" upstream="master" dest-branch="master"/>
  </manifest>
